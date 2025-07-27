@@ -1,4 +1,4 @@
-### 1️⃣ Create the Microsoft Form
+### Create the Microsoft Form
 
 1. Go to [Microsoft Forms](https://forms.office.com)
 2. Click **New Form** and name it “IT Support Request”
